@@ -1,0 +1,16 @@
+# Hoikka E-commerce Platform
+
+User-agent: *
+Allow: /
+Allow: /products
+Allow: /collections
+Allow: /category
+Disallow: /admin
+Disallow: /account
+Disallow: /checkout
+Disallow: /wishlist
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /api
+
+Sitemap: https://www.hoikka.dev/sitemap.xml
